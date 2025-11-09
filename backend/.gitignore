@@ -1,0 +1,14 @@
+# Directorios de Node
+/frontend/node_modules
+/frontend/dist
+/frontend/.vite
+
+# Directorios de Python
+/venv
+/.venv
+__pycache__/
+*.pyc
+*.log
+
+# Archivos específicos de entorno
+.env
